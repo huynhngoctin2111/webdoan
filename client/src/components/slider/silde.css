@@ -1,0 +1,31 @@
+/* Banner container */
+.homepage-banner {
+  max-width: 1200px;  /* Giảm kích thước chiều ngang */
+  margin: 0 auto;     /* Căn giữa */
+  padding: 0 15px;    /* Thêm padding hai bên */
+}
+
+/* Slide container */
+.banner-slide {
+  position: relative;
+  height: 250px;      /* Giảm chiều cao */
+  overflow: hidden;    /* Ẩn phần tràn ra ngoài */
+  border-radius: 8px;  /* Bo góc */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+}
+
+/* Style cho các ảnh slide */
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Đảm bảo ảnh phủ kín khung mà không bị méo */
+  display: none;       /* Mặc định ẩn tất cả ảnh */
+  position: absolute;  /* Đặt vị trí tuyệt đối để chồng lên nhau */
+  top: 0;
+  left: 0;
+}
+
+/* Hiển thị ảnh đầu tiên */
+.slide-img:first-child {
+  display: block;
+}
